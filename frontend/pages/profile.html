@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile - AskBoard</title>
+  <link rel="stylesheet" href="/static/css/base.css">
+  <link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body class="app-page settings-page">
+  <header class="app-topbar">
+    <div class="app-topbar-inner">
+      <a class="ui-wordmark" href="/">AskBoard</a>
+      <a class="ui-button ui-button--text" href="/">Back to app</a>
+    </div>
+  </header>
+
+  <main class="settings-shell">
+    <h1>Profile</h1>
+
+    <section class="ui-card settings-card" id="details">
+      <h2>Your details</h2>
+      <form id="profile-form" novalidate>
+        <div class="settings-field">
+          <label for="profile-name">Name</label>
+          <input class="ui-input" id="profile-name" name="name" type="text" maxlength="80" autocomplete="name">
+        </div>
+        <div class="settings-field">
+          <label for="profile-email">Email</label>
+          <p class="settings-static" id="profile-email"></p>
+        </div>
+        <div class="settings-row">
+          <button class="ui-button ui-button--primary" type="submit">Save name</button>
+          <span class="settings-status" id="profile-status" role="status" aria-live="polite"></span>
+        </div>
+      </form>
+    </section>
+
+    <section class="ui-card settings-card">
+      <h2>Account</h2>
+      <p class="ui-muted">Password, appearance and account deletion are on the settings page.</p>
+      <div class="settings-row">
+        <a class="ui-button ui-button--secondary" href="/settings">Open settings</a>
+        <button class="ui-button ui-button--text" id="profile-sign-out" type="button">Sign out</button>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/static/js/app/profile-page.js"></script>
+</body>
+</html>

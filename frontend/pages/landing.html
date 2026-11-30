@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AskBoard - Conversational business intelligence</title>
+  <meta
+    name="description"
+    content="Upload a CSV or Excel file, ask questions in plain English, and get a dashboard built from your data."
+  >
+  <link rel="stylesheet" href="/static/css/base.css">
+  <link rel="stylesheet" href="/static/css/landing.css">
+</head>
+<body class="lp-page">
+  <header class="lp-header">
+    <div class="ui-page-container lp-header-inner">
+      <a class="ui-wordmark" href="/landing">AskBoard</a>
+      <nav class="lp-nav" aria-label="Account">
+        <a class="ui-button ui-button--text" href="/login">Sign in</a>
+        <a class="ui-button ui-button--primary" href="/register">
+          Get started
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="lp-hero">
+      <div class="ui-page-container lp-hero-inner">
+        <div>
+          <p class="lp-eyebrow">Business intelligence from your files</p>
+          <h1>Ask your business data a question.</h1>
+          <p class="lp-hero-copy">
+            Upload a CSV or Excel file and ask in plain English.
+            AskBoard runs a safe database query, chooses the right chart,
+            and explains the result.
+          </p>
+          <div class="lp-hero-actions">
+            <a class="ui-button ui-button--primary" href="/register">
+              Get started
+            </a>
+            <a class="ui-button ui-button--secondary" href="/login">
+              Sign in
+            </a>
+          </div>
+        </div>
+
+        <div
+          class="lp-preview"
+          role="img"
+          aria-label="Preview of a dashboard with cards, a chart, and a summary"
+        >
+          <div class="lp-preview-top">
+            <span class="lp-preview-label">Question</span>
+            <div class="lp-preview-question">
+              Revenue by month and region
+            </div>
+          </div>
+
+          <div class="lp-preview-kpis">
+            <div class="lp-preview-kpi">
+              <span class="lp-preview-kpi-label">KPI</span>
+              <span
+                class="lp-preview-skeleton lp-preview-skeleton-value"
+              ></span>
+            </div>
+            <div class="lp-preview-kpi">
+              <span class="lp-preview-kpi-label">KPI</span>
+              <span
+                class="lp-preview-skeleton lp-preview-skeleton-value"
+              ></span>
+            </div>
+            <div class="lp-preview-kpi">
+              <span class="lp-preview-kpi-label">KPI</span>
+              <span
+                class="lp-preview-skeleton lp-preview-skeleton-value"
+              ></span>
+            </div>
+          </div>
+
+          <div class="lp-preview-grid">
+            <div class="lp-preview-chart">
+              <div class="lp-preview-chart-head">
+                <span>Trend</span>
+                <span
+                  class="lp-preview-skeleton lp-preview-chip"
+                ></span>
+              </div>
+              <div class="lp-preview-bars" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+
+            <div class="lp-preview-summary">
+              <div class="lp-preview-summary-head">
+                <span>Summary</span>
+              </div>
+              <div class="lp-preview-summary-lines" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp-section">
+      <div class="ui-page-container">
+        <h2 class="lp-section-heading">What it does</h2>
+        <div class="lp-capability-grid">
+          <article class="lp-capability">
+            <h3>Ask in plain English</h3>
+            <p>
+              Write the business question you already have in mind.
+              No SQL and no manual chart setup.
+            </p>
+          </article>
+
+          <article class="lp-capability">
+            <h3>Charts chosen for you</h3>
+            <p>
+              Results become line charts, bar charts, donut charts,
+              scatter plots, KPI cards, or clean tables based on the data.
+            </p>
+          </article>
+
+          <article class="lp-capability">
+            <h3>Honest answers</h3>
+            <p>
+              If your data cannot answer a question, AskBoard says so
+              instead of making up a result.
+            </p>
+          </article>
+
+          <article class="lp-capability">
+            <h3>Follow-up questions</h3>
+            <p>
+              Change a filter, time period, metric, or chart without
+              starting the question again.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="lp-section">
+      <div class="ui-page-container">
+        <h2 class="lp-section-heading">How it works</h2>
+        <div class="lp-steps">
+          <article class="lp-step">
+            <p class="lp-step-number">Step 1</p>
+            <h3>Upload your file</h3>
+            <p>Add a CSV or Excel file and review the data health report.</p>
+          </article>
+
+          <article class="lp-step">
+            <p class="lp-step-number">Step 2</p>
+            <h3>Ask a question</h3>
+            <p>Use plain English to describe the result you need.</p>
+          </article>
+
+          <article class="lp-step">
+            <p class="lp-step-number">Step 3</p>
+            <h3>Review and refine</h3>
+            <p>Read the dashboard, then ask a follow-up to adjust it.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lp-footer">
+    <div class="ui-page-container">AskBoard</div>
+  </footer>
+
+  <script type="module" src="/static/js/landing.js"></script>
+</body>
+</html>

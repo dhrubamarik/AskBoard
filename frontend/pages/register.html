@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create account - AskBoard</title>
+  <meta
+    name="description"
+    content="Create an AskBoard account."
+  >
+  <link rel="stylesheet" href="/static/css/base.css">
+  <link rel="stylesheet" href="/static/css/auth.css">
+</head>
+<body class="auth-page" data-auth-page="register">
+  <header class="auth-header">
+    <div class="ui-page-container auth-header-inner">
+      <a class="ui-wordmark" href="/landing">AskBoard</a>
+      <a class="auth-back" href="/landing">Back to landing</a>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <section class="auth-card" aria-labelledby="register-title">
+      <h1 id="register-title">Create account</h1>
+      <p class="auth-intro">
+        Use an email address and a password of at least 8 characters.
+      </p>
+
+      <form class="auth-form" data-auth-form novalidate>
+        <div
+          class="ui-alert ui-alert--danger"
+          data-form-error
+          role="alert"
+          hidden
+        ></div>
+
+        <div class="ui-field">
+          <label class="ui-label" for="register-name">Name</label>
+          <input
+            class="ui-input"
+            id="register-name"
+            name="name"
+            type="text"
+            autocomplete="name"
+            maxlength="80"
+            required
+            aria-describedby="register-name-error"
+          >
+          <p
+            class="ui-field-error"
+            id="register-name-error"
+            data-error-for="name"
+            aria-live="polite"
+          ></p>
+        </div>
+
+        <div class="ui-field">
+          <label class="ui-label" for="register-email">Email</label>
+          <input
+            class="ui-input"
+            id="register-email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            inputmode="email"
+            required
+            aria-describedby="register-email-error"
+          >
+          <p
+            class="ui-field-error"
+            id="register-email-error"
+            data-error-for="email"
+            aria-live="polite"
+          ></p>
+        </div>
+
+        <div class="ui-field">
+          <label class="ui-label" for="register-password">Password</label>
+          <div class="auth-password-wrap">
+            <input
+              class="ui-input"
+              id="register-password"
+              name="password"
+              type="password"
+              autocomplete="new-password"
+              required
+              aria-describedby="register-password-help register-password-error"
+            >
+            <button
+              class="ui-button ui-button--text auth-password-toggle"
+              type="button"
+              data-password-toggle
+              aria-pressed="false"
+            >
+              Show password
+            </button>
+          </div>
+          <p class="ui-help" id="register-password-help">
+            Use between 8 and 128 characters.
+          </p>
+          <p
+            class="ui-field-error"
+            id="register-password-error"
+            data-error-for="password"
+            aria-live="polite"
+          ></p>
+        </div>
+
+        <button
+          class="ui-button ui-button--primary auth-submit"
+          type="submit"
+          data-submit
+        >
+          Create account
+        </button>
+      </form>
+
+      <p class="auth-alternate">
+        Already have an account?
+        <a href="/login">Sign in</a>
+      </p>
+    </section>
+  </main>
+
+  <script type="module" src="/static/js/auth.js"></script>
+</body>
+</html>

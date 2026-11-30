@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AskBoard</title>
+  <link rel="stylesheet" href="/static/css/base.css">
+  <link rel="stylesheet" href="/static/css/app.css">
+  <script src="https://cdn.plot.ly/plotly-2.32.0.min.js"></script>
+</head>
+<body class="app-page">
+  <header class="app-topbar">
+    <div class="app-topbar-inner">
+      <a class="ui-wordmark" href="/">AskBoard</a>
+       <div class="app-user">
+        <button
+          id="profile-trigger"
+          class="app-profile-trigger"
+          type="button"
+          aria-haspopup="menu"
+          aria-expanded="false"
+        >
+          <span id="app-user-name" aria-live="polite">Account</span>
+          <span class="app-profile-caret" aria-hidden="true"></span>
+        </button>
+        <div class="app-profile-menu" id="profile-menu" role="menu" hidden>
+          <a class="app-profile-item" href="/profile" role="menuitem">Profile</a>
+          <a class="app-profile-item" href="/settings" role="menuitem">Settings</a>
+          <button class="app-profile-item" id="theme-toggle" type="button" role="menuitem">Dark mode</button>
+          <hr class="app-profile-divider">
+          <button class="app-profile-item" id="sign-out" type="button" role="menuitem">Sign out</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="app-layout">
+    <aside class="app-sidebar" aria-label="Sidebar">
+      <div class="app-sidebar-section">
+        <div class="app-sidebar-header">
+          <h2 id="chats-heading">Chats</h2>
+          <button id="new-chat" class="ui-button ui-button--secondary" type="button">New chat</button>
+        </div>
+        <div id="conversation-list" class="app-conversation-list">
+          <p class="app-sidebar-empty">No chats yet.</p>
+        </div>
+      </div>
+
+      <div class="app-sidebar-section">
+        <div class="app-sidebar-header">
+          <h2 id="datasets-heading">Datasets</h2>
+          <button id="upload-trigger" class="ui-button ui-button--secondary app-upload-trigger">Upload</button>
+          <input type="file" id="upload-input" accept=".csv, .xlsx, .xls" hidden>
+        </div>
+
+        <div id="dataset-list" class="app-dataset-list">
+          <p class="app-sidebar-empty" id="dataset-empty">No datasets yet.</p>
+        </div>
+      </div>
+    </aside>
+
+    <main class="app-main">
+      <div class="app-content" id="main-view">
+        <section class="app-empty" aria-labelledby="app-empty-title">
+          <h1 id="app-empty-title">Upload a dataset to begin</h1>
+          <p>Upload a CSV or Excel file to see the health report and start asking questions.</p>
+        </section>
+      </div>
+
+      <div class="app-questionbar">
+        <form class="app-question-form" id="question-form">
+          <div class="app-question-input-wrap">
+            <label class="ui-visually-hidden" for="question-input">Ask a question</label>
+            <input class="ui-input" id="question-input" name="question" type="text" placeholder="Ask a question..." disabled>
+          </div>
+          <button class="ui-button ui-button--primary" type="submit" id="ask-btn" disabled>Ask</button>
+        </form>
+        <p class="app-question-note" id="question-note">Questions are disabled until a dataset is available.</p>
+      </div>
+    </main>
+  </div>
+
+  <div id="upload-overlay" class="app-upload-overlay" hidden>
+    <div class="app-upload-modal ui-card">
+      <h3>Uploading dataset</h3>
+      <p class="ui-muted" id="upload-status">Processing file. This may take a moment.</p>
+      <div class="app-upload-progress" id="upload-progress"></div>
+    </div>
+  </div>
+
+  <script src="/static/js/app/insights.js"></script>
+  <script type="module" src="/static/js/app/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Settings - AskBoard</title>
+  <link rel="stylesheet" href="/static/css/base.css">
+  <link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body class="app-page settings-page">
+  <header class="app-topbar">
+    <div class="app-topbar-inner">
+      <a class="ui-wordmark" href="/">AskBoard</a>
+      <a class="ui-button ui-button--text" href="/">Back to app</a>
+    </div>
+  </header>
+
+  <main class="settings-shell">
+    <h1>Settings</h1>
+
+    <section class="ui-card settings-card" id="appearance">
+      <h2>Appearance</h2>
+      <fieldset class="settings-fieldset">
+        <legend class="ui-visually-hidden">Theme</legend>
+        <label class="settings-choice">
+          <input type="radio" name="theme" value="light">
+          <span>Light</span>
+        </label>
+        <label class="settings-choice">
+          <input type="radio" name="theme" value="dark">
+          <span>Dark</span>
+        </label>
+      </fieldset>
+      <p class="ui-muted">Theme is saved in this browser only.</p>
+    </section>
+
+    <section class="ui-card settings-card" id="password">
+      <h2>Password</h2>
+      <form id="password-form" novalidate>
+        <div class="settings-field">
+          <label for="current-password">Current password</label>
+          <input class="ui-input" id="current-password" name="current_password" type="password" autocomplete="current-password">
+        </div>
+        <div class="settings-field">
+          <label for="new-password">New password</label>
+          <input class="ui-input" id="new-password" name="new_password" type="password" autocomplete="new-password">
+        </div>
+        <div class="settings-field">
+          <label for="confirm-password">Confirm new password</label>
+          <input class="ui-input" id="confirm-password" name="confirm_password" type="password" autocomplete="new-password">
+        </div>
+        <div class="settings-row">
+          <button class="ui-button ui-button--primary" type="submit">Change password</button>
+          <span class="settings-status" id="password-status" role="status" aria-live="polite"></span>
+        </div>
+      </form>
+    </section>
+
+    <section class="ui-card settings-card settings-danger" id="danger">
+      <h2>Delete account</h2>
+      <p class="ui-muted">This removes your datasets, chats and account. It cannot be undone.</p>
+      <form id="delete-form" novalidate>
+        <div class="settings-field">
+          <label for="delete-password">Confirm your password</label>
+          <input class="ui-input" id="delete-password" name="password" type="password" autocomplete="current-password">
+        </div>
+        <label class="settings-choice">
+          <input type="checkbox" id="delete-confirm">
+          <span>I understand this cannot be undone</span>
+        </label>
+        <div class="settings-row">
+          <button class="ui-button ui-button--primary settings-danger-button" id="delete-button" type="submit" disabled>Delete account</button>
+          <span class="settings-status" id="delete-status" role="status" aria-live="polite"></span>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script type="module" src="/static/js/app/settings.js"></script>
+</body>
+</html>
